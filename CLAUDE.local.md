@@ -56,7 +56,7 @@ All data flows through dedicated modules with clear responsibilities:
 
 ## Tech Stack
 - Language: JavaScript (ES6 modules, no build tools)
-- Map: MapLibre GL JS 5.24.0 (CDN with SRI hash)
+- Map: MapLibre GL JS 5.24.1 (CDN with SRI hash)
 - Tiles: VersaTiles Shadow (vector, dark theme basemap; provider is a swappable config descriptor — see `config.basemap` and `src/basemap.js`)
 - Data: MBTA V3 API via Server-Sent Events (SSE)
 - Tests: Node.js assert module (`node --experimental-vm-modules`)
