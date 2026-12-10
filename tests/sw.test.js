@@ -86,7 +86,7 @@ function testCrossOriginMBTANotIntercepted() {
  * Test: Cross-origin CDN (MapLibre GL) is NOT intercepted
  */
 function testCrossOriginCDNNotIntercepted() {
-    const event = makeFetchEvent('https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.js');
+    const event = makeFetchEvent('https://unpkg.com/maplibre-gl@5.24.1/dist/maplibre-gl.js');
     fetchHandler(event);
     assert.strictEqual(respondWithCalled, false, 'Cross-origin CDN must NOT be intercepted');
     console.log('  ok — cross-origin CDN not intercepted');

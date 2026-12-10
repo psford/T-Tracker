@@ -70,7 +70,7 @@ No circular dependencies. Pure modules (`vehicle-math.js`, `vehicle-icons.js`, `
 | Layer | Technology | Version | Source |
 |-------|-----------|---------|--------|
 | Language | JavaScript (ES6 modules) | ES2020+ | Native browser |
-| Map | MapLibre GL JS | 5.24.0 | CDN (unpkg) with SRI hash |
+| Map | MapLibre GL JS | 5.24.1 | CDN (unpkg) with SRI hash |
 | Basemap tiles | VersaTiles Shadow (vector) | -- | tiles.versatiles.org, via `config.basemap` |
 | Data API | MBTA V3 | v3 | api-v3.mbta.com |
 | Streaming | Server-Sent Events (SSE) | -- | Native EventSource |
@@ -94,8 +94,8 @@ No circular dependencies. Pure modules (`vehicle-math.js`, `vehicle-icons.js`, `
 
 | Dependency | Purpose | Loaded From | Integrity |
 |-----------|---------|-------------|-----------|
-| MapLibre GL JS 5.24.0 CSS | Map styling | unpkg.com CDN | SRI hash in index.html |
-| MapLibre GL JS 5.24.0 JS | Map rendering, markers, popups, polylines | unpkg.com CDN | SRI hash in index.html |
+| MapLibre GL JS 5.24.1 CSS | Map styling | unpkg.com CDN | SRI hash in index.html |
+| MapLibre GL JS 5.24.1 JS | Map rendering, markers, popups, polylines | unpkg.com CDN | SRI hash in index.html |
 | VersaTiles Shadow style | Basemap imagery (vector) | tiles.versatiles.org | No API key; fair-use terms unconfirmed, see `docs/decisions.md` |
 | MBTA V3 API | Vehicle positions, routes, stops | api-v3.mbta.com | API key required |
 
